@@ -1,82 +1,115 @@
-<br clear="both">
-
-###
-
-<br clear="both">
 
 <div align="center">
-  <img height="200" src="banner.png"  />
+  <img width="100%" src="banner.png" alt="Banner" />
 </div>
-
-<div align="center">
-
-```
-██████╗ ██╗   ██╗████████╗██████╗  █████╗     ██╗    ██╗██╗     ██╗ █████╗ ██╗   ██╗ █████╗
-██╔══██╗██║   ██║╚══██╔══╝██╔══██╗██╔══██╗    ██║    ██║██║     ██║██╔══██╗╚██╗ ██╔╝██╔══██╗
-██████╔╝██║   ██║   ██║   ██████╔╝███████║    ██║ █╗ ██║██║     ██║███████║ ╚████╔╝ ███████║
-██╔═══╝ ██║   ██║   ██║   ██╔══██╗██╔══██║    ██║███╗██║██║██   ██║██╔══██║  ╚██╔╝  ██╔══██║
-██║     ╚██████╔╝   ██║   ██║  ██║██║  ██║    ╚███╔███╔╝██║╚█████╔╝██║  ██║   ██║   ██║  ██║
-╚═╝      ╚═════╝    ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝     ╚══╝╚══╝ ╚═╝ ╚════╝ ╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝
-```
-
-</div>
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=00C8FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Putra+Wijaya;Full-Stack+Developer;Laravel+%26+PHP+Enthusiast;Building+impactful+web+systems" alt="Typing SVG" />
-</div>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=PutraWijayaa&style=for-the-badge&color=00c8ff&label=PROFILE+VIEWS" alt="Profile Views"/>
-  &nbsp;
-  <img src="https://img.shields.io/github/followers/PutraWijayaa?style=for-the-badge&color=00c8ff&labelColor=0d1117&label=FOLLOWERS" alt="Followers"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/STATUS-Available%20for%20Collab-00ff88?style=for-the-badge&labelColor=0d1117" alt="Status"/>
-</div>
-
-##
-
-<br clear="both">
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=PutraWijayaa&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=vision-friendly-dark&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=PutraWijayaa&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=vision-friendly-dark&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
-
-
-<hr>
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
-  <img src="https://raw.githubusercontent.com/PutraWijayaa/PutraWijayaa/output/snake.svg" alt="Snake animation" />
-</picture>
-</div>
-
-###
 
 <br>
 
-## 🌐 Connect with Me
+<div align="center">
 
-<div>
-  <a href="https://www.linkedin.com/in/putra-wijaya-b5b8a41a7/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="50" height="35" alt="LinkedIn logo" />
-  </a>
-  <a href="https://www.kaggle.com/putrawijaya" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/7/7c/Kaggle_logo.png" width="50" height="35" alt="Kaggle logo" />
-  </a>
+```
+██████╗ ██╗   ██╗████████╗██████╗  █████╗ 
+██╔══██╗██║   ██║╚══██╔══╝██╔══██╗██╔══██╗
+██████╔╝██║   ██║   ██║   ██████╔╝███████║
+██╔═══╝ ██║   ██║   ██║   ██╔══██╗██╔══██║
+██║     ╚██████╔╝   ██║   ██║  ██║██║  ██║
+╚═╝      ╚═════╝    ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═╝
+```
+
+</div>
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=3000&pause=1000&color=00C8FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+little+corner;Just+here+for+fun;Nothing+serious+here;Stay+curious%2C+stay+chill;Enjoy+the+little+things" alt="Typing SVG" />
 </div>
 
 <div align="center">
 
+  <img src="https://img.shields.io/badge/MOOD-CHILL-00C8FF?style=for-the-badge&labelColor=0d1117" />
+
+  <img src="https://img.shields.io/badge/PURPOSE-JUST%20FOR%20FUN-00FF88?style=for-the-badge&labelColor=0d1117" />
+
+  <img src="https://komarev.com/ghpvc/?username=PutraWijayaa&style=for-the-badge&color=00c8ff&label=VISITORS" />
+
+</div>
+
+<br>
+
+---
+
+<div align="center">
+
+### Welcome, Internet Stranger.
+
+Nothing special here.
+
+Just a little corner of the internet filled with random things,
+unfinished ideas, curiosity, and occasional chaos.
+
+No pressure. No expectations. Just vibes.
+
+</div>
+
+---
+
+<br>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/PutraWijayaa/PutraWijayaa/output/snake.svg" alt="Contribution Snake" width="100%" />
+</div>
+
+<br>
+
+<div align="center">
+
+### Current Status
+
 ```
-╔══════════════════════════════════════════════════════════╗
-║   "First, solve the problem. Then, write the code."     ║
-║                                          — John Johnson  ║
-╚══════════════════════════════════════════════════════════╝
+╔══════════════════════════════════════╗
+║                                      ║
+║   SYSTEM STATUS : ONLINE             ║
+║   CURRENT MOOD  : CHILLING           ║
+║   CURIOSITY     : UNLIMITED          ║
+║   EXPECTATIONS  : NONE               ║
+║   SERIOUSNESS   : NOT FOUND          ║
+║                                      ║
+╚══════════════════════════════════════╝
 ```
 
-**© 2025 · PutraWijayaa**
+</div>
+
+---
+
+<div align="center">
+
+### Find Me Somewhere
+
+<a href="https://www.linkedin.com/in/putra-wijaya-b5b8a41a7/">
+  <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00C8FF" alt="LinkedIn" />
+</a>
+
+<a href="https://www.kaggle.com/putrawijaya">
+  <img src="https://img.shields.io/badge/Kaggle-0d1117?style=for-the-badge&logo=kaggle&logoColor=00C8FF" alt="Kaggle" />
+</a>
+
+</div>
+
+<br>
+
+<div align="center">
+
+```
+╔══════════════════════════════════════════╗
+║                                          ║
+║     Life is short. Stay curious.         ║
+║           Enjoy the chaos.               ║
+║                                          ║
+╚══════════════════════════════════════════╝
+```
+
+Thanks for stopping by.
+
+**See you somewhere on the internet.**
+
+<sub>Just another human on the internet · PutraWijayaa</sub>
 
 </div>
